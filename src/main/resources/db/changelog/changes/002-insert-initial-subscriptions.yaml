@@ -1,0 +1,27 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-insert-initial-subscriptions
+      author: subscription
+      changes:
+        - insert:
+            tableName: subscriptions
+            columns:
+              - column:
+                  name: login
+                  value: andryukha
+              - column:
+                  name: type
+                  value: PAID
+              - column:
+                  name: expires_at
+                  valueDate: 2026-02-22T00:00:00
+
+        - insert:
+            tableName: subscriptions
+            columns:
+              - column:
+                  name: login
+                  value: aliona123
+              - column:
+                  name: type
+                  value: FREE

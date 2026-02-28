@@ -1,0 +1,25 @@
+# build output
+target/
+out/
+build/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VCS
+.git/
+.gitignore
+
+# logs
+*.log
+
+# misc
+*.swp
+*.swo
